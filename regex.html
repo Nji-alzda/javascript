@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    let pattern1=/merhaba/;
+    document.writeln("Metinde merhaba kelimesini bulunuz: ");
+    document.writeln(pattern1.test("merhaba dünya"));
+    document.writeln("<br>");
+
+    let pattern2=/merhaba/i;
+    document.writeln("Metinde bulunan büyük küçük harf duyarlılığını kaldır:");
+    document.writeln(pattern2.test("MERHABA"));
+    document.writeln("<br>");
+
+    let pattern3=/el/gi;
+    let text="Elma el ele el ele";
+    document.writeln("<u>Elma el ele el ele </u> metinde bulunan <u>el</u> kelimlerini bulunuz:");
+    document.writeln(text.match(pattern3));
+    document.writeln("<br>");
+
+
+    let pattern4=/\d/;
+    document.writeln("Bügün 04 Aralık metinde rakam var mı?");
+    document.writeln(pattern4.test("Bügün 04 Aralık"));
+    document.writeln("<br>");
+
+    document.writeln("a1b2c3 rakam var mı?");
+    document.writeln(pattern4.test("a1b2c3"));
+    document.writeln("<br>");
+
+
+
+
+
+</script>
+</html>
